@@ -65,6 +65,10 @@ VITE_API_URL=http://localhost:8000
 
 Para Vercel, configurar `VITE_API_URL` con la URL publica del backend.
 
+Si Vercel detecta el monorepo como un proyecto con multiples servicios, usar el
+`vercel.json` de la raiz del repositorio. El frontend queda servido desde
+`frontend/` y el backend se mantiene separado para Render.
+
 ## Advertencia legal
 
 Este proyecto es una herramienta informativa en etapa inicial. No ofrece asesoria legal, financiera, actuarial ni previsional. Los resultados futuros dependeran de formulas oficiales, validaciones y supuestos que todavia no estan implementados.
